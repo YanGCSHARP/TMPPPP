@@ -1,0 +1,15 @@
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\bin\Debug\net8.0\MyHotel.Application.deps.json
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\bin\Debug\net8.0\MyHotel.Application.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\bin\Debug\net8.0\MyHotel.Application.pdb
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\bin\Debug\net8.0\MyHotel.Domain.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\bin\Debug\net8.0\MyHotel.Domain.pdb
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\obj\Debug\net8.0\MyHotel.Application.csproj.AssemblyReference.cache
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\obj\Debug\net8.0\MyHotel.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\obj\Debug\net8.0\MyHotel.Application.AssemblyInfoInputs.cache
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\obj\Debug\net8.0\MyHotel.Application.AssemblyInfo.cs
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\obj\Debug\net8.0\MyHotel.Application.csproj.CoreCompileInputs.cache
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\obj\Debug\net8.0\MyHotel..5C5AC4C2.Up2Date
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\obj\Debug\net8.0\MyHotel.Application.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\obj\Debug\net8.0\refint\MyHotel.Application.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\obj\Debug\net8.0\MyHotel.Application.pdb
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Application\obj\Debug\net8.0\ref\MyHotel.Application.dll

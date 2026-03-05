@@ -1,0 +1,17 @@
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\bin\Debug\net8.0\MyHotel.Infrastructure.deps.json
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\bin\Debug\net8.0\MyHotel.Infrastructure.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\bin\Debug\net8.0\MyHotel.Infrastructure.pdb
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\bin\Debug\net8.0\MyHotel.Application.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\bin\Debug\net8.0\MyHotel.Domain.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\bin\Debug\net8.0\MyHotel.Domain.pdb
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\bin\Debug\net8.0\MyHotel.Application.pdb
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\obj\Debug\net8.0\MyHotel.Infrastructure.csproj.AssemblyReference.cache
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\obj\Debug\net8.0\MyHotel.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\obj\Debug\net8.0\MyHotel.Infrastructure.AssemblyInfoInputs.cache
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\obj\Debug\net8.0\MyHotel.Infrastructure.AssemblyInfo.cs
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\obj\Debug\net8.0\MyHotel.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\obj\Debug\net8.0\MyHotel..4AF1E32D.Up2Date
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\obj\Debug\net8.0\MyHotel.Infrastructure.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\obj\Debug\net8.0\refint\MyHotel.Infrastructure.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\obj\Debug\net8.0\MyHotel.Infrastructure.pdb
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Infrastructure\obj\Debug\net8.0\ref\MyHotel.Infrastructure.dll

@@ -1,0 +1,11 @@
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\bin\Debug\net8.0\MyHotel.Domain.deps.json
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\bin\Debug\net8.0\MyHotel.Domain.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\bin\Debug\net8.0\MyHotel.Domain.pdb
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\obj\Debug\net8.0\MyHotel.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\obj\Debug\net8.0\MyHotel.Domain.AssemblyInfoInputs.cache
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\obj\Debug\net8.0\MyHotel.Domain.AssemblyInfo.cs
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\obj\Debug\net8.0\MyHotel.Domain.csproj.CoreCompileInputs.cache
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\obj\Debug\net8.0\MyHotel.Domain.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\obj\Debug\net8.0\refint\MyHotel.Domain.dll
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\obj\Debug\net8.0\MyHotel.Domain.pdb
+C:\Work\TMPPP\CURSOVAEA\src\MyHotel.Domain\obj\Debug\net8.0\ref\MyHotel.Domain.dll
